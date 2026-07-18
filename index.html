@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Tanisha 🌌✨</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-card">
+      <div class="loader-ring"></div>
+      <h1>Among The Stars</h1>
+      <p>Preparing a quiet little universe...</p>
+    </div>
+  </div>
+
+  <div class="background">
+    <div id="petals"></div>
+    <div class="stars"></div>
+    <div class="moon"></div>
+    <div class="shooting-star star-1"></div>
+    <div class="shooting-star star-2"></div>
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+  </div>
+
+  <main class="app">
+    <section class="scene active" id="introScene">
+      <p class="eyebrow">A birthday story for Tanisha</p>
+      <h1>A Long Time Ago...</h1>
+      <div class="story-text" id="introText"></div>
+
+<p id="introSubtitle" class="intro-subtitle"></p>
+
+<p id="introMagic" class="intro-magic"></p>
+
+      <div class="button-row">
+        <button class="primary-btn" id="beginBtn">Begin the Journey</button>
+        <button class="ghost-btn" id="musicBtn">Play Music</button>
+      </div>
+
+      <audio id="bgMusic" loop>
+        <source src="music/birthday.mp3" type="audio/mpeg" />
+      </audio>
+    </section>
+
+    <section class="scene" id="rocketScene">
+      <div class="rocket-stage">
+        <div class="rocket">🚀</div>
+        <div class="rocket-text">Travelling among the stars...</div>
+      </div>
+    </section>
+
+    <section class="scene planet-scene" id="planet1">
+      <div class="planet-card">
+        <p class="chapter-number">CHAPTER I</p>
+        <h2>👽 THE ALIEN</h2>
+        <div class="planet-story" id="story1"></div>
+        <img class="memory-photo" id="photo1" src="images/photo1.jpg" alt="Tanisha photo 1" />
+        <button class="primary-btn next-btn" id="next1">Continue Journey →</button>
+      </div>
+    </section>
+
+    <section class="scene planet-scene" id="planet2">
+      <div class="planet-card">
+        <p class="chapter-number">CHAPTER II</p>
+        <h2>📚 THE READER</h2>
+        <div class="planet-story" id="story2"></div>
+        <img class="memory-photo" id="photo2" src="images/photo2.jpg" alt="Tanisha photo 2" />
+        <button class="primary-btn next-btn" id="next2">Continue Journey →</button>
+      </div>
+    </section>
+
+    <section class="scene planet-scene" id="planet3">
+      <div class="planet-card">
+        <p class="chapter-number">CHAPTER III</p>
+        <h2>🎨 THE ARTIST</h2>
+        <div class="planet-story" id="story3"></div>
+        <img class="memory-photo" id="photo3" src="images/photo3.jpg" alt="Tanisha artwork" />
+        <button class="primary-btn next-btn" id="next3">Continue Journey →</button>
+      </div>
+    </section>
+
+    <section class="scene planet-scene" id="planet4">
+      <div class="planet-card">
+        <p class="chapter-number">CHAPTER IV</p>
+        <h2>🌌 THE STARGAZER</h2>
+        <div class="planet-story" id="story4"></div>
+        <img class="memory-photo" id="photo4" src="images/photo4.jpg" alt="Tanisha photo 4" />
+        <button class="primary-btn next-btn" id="next4">Continue Journey →</button>
+      </div>
+    </section>
+
+    <section class="scene planet-scene" id="planet5">
+      <div class="planet-card">
+        <p class="chapter-number">CHAPTER V</p>
+        <h2>🤝 OUR STORY</h2>
+        <div class="planet-story" id="story5"></div>
+        <img class="memory-photo" id="photo5" src="images/photo5.jpg" alt="Nikhil and Tanisha" />
+        <button class="primary-btn next-btn" id="next5">Continue Journey →</button>
+      </div>
+    </section>
+
+    <section class="scene" id="endingScene">
+
+    <div class="ending-card">
+
+        <p class="eyebrow">Final Chapter</p>
+
+        <h1>A Letter For Tanisha</h1>
+
+        <div class="letter-container">
+
+            <div id="envelope">
+
+                <div class="envelope-icon">
+                    💌
+                </div>
+
+                <h2>A Letter For Tanisha</h2>
+
+                <button id="openLetter" class="primary-btn">
+                    Open Letter
+                </button>
+
+            </div>
+
+            <div id="constellation" style="display:none;">
+
+    <div id="starField"></div>
+
+    <svg id="constellationLines"></svg>
+
+    <div id="starName">TANISHA</div>
+
+    <div id="birthdayGlow">
+        ✨ HAPPY BIRTHDAY ✨
+    </div>
+
+    <p id="spaceQuote">
+        "The universe is full of stars...<br>
+        but today,<br>
+        my favorite one is you."
+    </p>
+
+</div>
+
+            <div id="letter">
+
+                <div id="endingText" class="ending-text"></div>
+
+                <button id="replayBtn"
+                        class="primary-btn"
+                        style="display:none;">
+                    🔄 Play Again
+                </button>
+
+            </div>
+
+        </div>
+
+        <p class="signature">— Nikhil</p>
+
+    </div>
+
+</section>
+
+    <div class="toast" id="toast"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
